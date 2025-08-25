@@ -1,0 +1,155 @@
+
+.input_area {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.search_form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: none;
+}
+
+#search_bar {
+    width: 20%;
+    height: 40px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 40px;
+    border: solid 2px #333;
+    transition: width 0.3s ease;
+}
+
+#search_bar:focus {
+    width: 40%;
+    outline: none;
+}
+
+.search_button {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search_button:hover {
+    background-color: #555;
+}
+
+
+.page {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    flex: 0 0 auto;
+    width: 300px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #444;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card .image-gallery {
+    position: relative;
+    overflow: hidden;
+}
+
+.card .image-gallery img {
+    border-radius: 12px;
+    transition: opacity 0.5s ease-in-out;
+    width: 100%;
+    height: auto;
+}
+
+.card img {
+    display: block;
+    margin: 0 auto;
+}
+
+.card h3 {
+    font-size: 1.2em;
+    color: #333;
+    margin: 10px 0;
+}
+
+.card p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.card p span {
+    color: black;
+}
+
+.scroll_left, .scroll_right {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.4em;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.scroll_left {
+    left: 10px;
+}
+
+.scroll_right {
+    right: 10px;
+}
+
+.bx-left-arrow-alt, .bx-right-arrow-alt{
+    font-size: 1.4em;
+    color: black;
+    cursor: pointer;
+}
+
+
+.scroll_left:hover .scroll_right:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+    transform: scale(1.1);
+}
+
+.scroll_left:active, .scroll_right:active {
+    background-color: gray;
+    color: black;
+    transform: scale(1);
+}
+
+.scroll_left:focus, .scroll_right:focus {
+    outline: none;
+}

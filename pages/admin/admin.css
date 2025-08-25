@@ -1,0 +1,79 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    flex-direction: column;
+}
+
+h2, h3 {
+    text-align: center;
+    color: black;
+}
+
+h3 {
+    margin-top: 30px;
+}
+
+.mobile_add, .mobile_edit {
+    border: solid 1px black;
+    width: 550px;
+    height: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.add_input {
+    width:  80%;
+    height: 30px;
+    border-radius: 30px;
+    margin-top: 10px;
+    font-size: 1.1em;
+    padding: 10px;
+}
+
+
+.admin_button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.admin_button:hover{
+    background-color: white;
+    color: #333;
+    border: #333 solid 1px;
+}
+
+
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #444;
+    color: #333;
+    
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

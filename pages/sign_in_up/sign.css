@@ -1,0 +1,63 @@
+.sing_body {
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    flex-direction: column;
+}
+
+.sign_head{
+    display: flex;
+}
+
+.sign_head h3{
+    position: absolute;
+    left: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sign_head h3:hover{
+    opacity: 50%;
+}
+
+.sign_form {
+    border: solid 1px black;
+    background-color: white;
+    width: 400px;
+    height: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.sign_input {
+    width:  80%;
+    height: 30px;
+    border-radius: 30px;
+    margin-top: 10px;
+    font-size: 1.1em;
+    padding: 5px;
+}
+
+
+.sign_button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.sign_button:hover{
+    background-color: white;
+    color: #333;
+    border: #333 solid 1px;
+}
